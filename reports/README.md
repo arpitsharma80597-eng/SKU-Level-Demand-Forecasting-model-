@@ -1,11 +1,10 @@
-# Reports and outputs
+# Reports and visual outputs
 
-Run `python src/run_pipeline.py` from the repository root to generate the CSV outputs in `data/`.
+The report snapshots are based on the synthetic dataset committed in `data/`.
 
-Review the following in order:
-1. `weekly_demand.csv` to understand the weekly demand profile.
-2. `backtest_results.csv` to compare predictions with held-out actual demand.
-3. `model_metrics.csv` for overall MAE, RMSE and WAPE.
-4. `forecast_next_week.csv` for the next-week SKU estimates.
+- `executive_summary.md`: scope, sample metrics and business recommendation.
+- `model_performance.md`: backtesting design and metric interpretation.
+- `weekly_demand_trend.svg`: aggregate weekly demand across all SKUs.
+- `top_sku_demand.svg`: total demand by SKU.
 
-The report values are generated from synthetic data. Do not present them as actual company performance.
+To regenerate the underlying CSV files, run `python src/run_pipeline.py` from the repository root. The SVG and Markdown report snapshots are illustrative committed outputs and can be refreshed after changing the dataset or model.
