@@ -1,13 +1,20 @@
 # AI usage log
 
-AI assistance was used during project planning and drafting to help organize the workflow, explain forecasting concepts, and review code structure.
+AI assistance was used to help plan the repository structure, draft parts of the Python and SQL workflow, improve documentation, and review the forecasting approach.
 
-## Areas where assistance was used
-- Structuring the project into data preparation, weekly aggregation, forecasting, and backtesting steps.
-- Drafting an initial Python pipeline and example SQL queries.
-- Suggesting evaluation metrics (MAE, RMSE and WAPE).
+## Areas where AI assistance was used
+- Organizing the work into data preparation, weekly aggregation, forecasting, evaluation and reporting.
+- Drafting and improving Python functions and SQL examples.
+- Explaining the moving-average baseline and time-based backtesting.
+- Drafting project documentation, the data dictionary and unit-test examples.
 
-## My review and verification
-I reviewed the project files and the logic before submission. The dataset is synthetic and generated with a fixed random seed so the example is reproducible. The forecast uses only historical weekly demand available before the forecast week. The backtest compares predictions with held-out weeks.
+## Human review before submission
+The project owner should complete and verify these steps before marking the project final:
+- [ ] Run the pipeline locally and confirm that all CSV output files are generated.
+- [ ] Run `pytest -q` and review any test failures.
+- [ ] Open the notebook and inspect the charts and summary tables.
+- [ ] Read the SQL queries and confirm the PostgreSQL table and column names.
+- [ ] Be able to explain why the moving-average baseline was selected and what its limitations are.
 
-Before treating this as a business forecast, the assumptions and results should be checked against real sales and inventory data. This log should be updated if further AI assistance is used.
+## Important note
+The sample dataset is synthetic and reproducible. It must not be presented as actual company data. This log should be updated honestly if additional AI assistance is used.
