@@ -1,0 +1,4 @@
+metric,value,observations
+MAE,2.3021,48
+RMSE,2.7272,48
+WAPE,0.0143,48
