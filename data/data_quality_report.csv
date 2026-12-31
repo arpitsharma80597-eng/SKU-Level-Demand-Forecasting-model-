@@ -1,0 +1,8 @@
+check,issue_count,status
+input_rows,3360,INFO
+missing_dates,0,PASS
+missing_skus,0,PASS
+missing_units,0,PASS
+negative_units,0,PASS
+duplicate_sale_date_sku,0,PASS
+valid_rows_after_cleaning,3360,INFO
