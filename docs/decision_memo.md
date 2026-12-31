@@ -1,15 +1,22 @@
-# Short decision memo
+# Business decision memo: SKU-level demand forecasting
 
-## Objective
-Estimate near-term weekly demand for each SKU to support replenishment planning.
+## Decision question
+Can a simple, explainable baseline provide a useful first estimate of next-week demand for each SKU?
 
-## Approach
-A four-week moving average is used as the baseline. It is transparent, quick to calculate, and provides a benchmark for more complex models.
+## Data and approach
+The demonstration uses reproducible synthetic daily sales for 12 SKUs over 40 complete Monday-to-Sunday weeks. Daily sales are cleaned and aggregated into weekly demand. The forecast for each SKU is the mean of its latest four observed weeks.
 
-## How performance is measured
-- **MAE:** average absolute difference between actual and predicted units.
-- **RMSE:** gives larger errors more weight.
-- **WAPE:** total absolute error divided by total actual demand.
+## Validation approach
+The final four weeks are held out in time order. A prediction for each held-out week uses only observations from earlier weeks. Overall results are summarized with mean absolute error (MAE), root mean squared error (RMSE) and weighted absolute percentage error (WAPE). SKU-level error outputs are also generated so that performance differences are visible.
+
+## How to use the outputs
+- Review `data/forecast_next_week.csv` for the next-week baseline estimate.
+- Review `data/sku_metrics.csv` to identify SKUs with comparatively high forecast error.
+- Review `data/data_quality_report.csv` before interpreting the outputs.
+- Use the charts in `reports/` as a quick overview of the synthetic demand profile.
 
 ## Recommendation
-Use the baseline as a starting benchmark, not as an automated purchasing decision. Review errors by SKU, check for stock-outs and promotions, and compare with seasonal or machine-learning models before operational use.
+Treat this moving-average model as a benchmark for discussion, not as an automatic replenishment instruction. Before operational use, test it on verified sales data and consider promotions, pricing, holidays, stock-outs, returns, lead times, minimum order quantities and product life cycles. Compare it with seasonal-naive and other forecasting approaches.
+
+## Limitations
+The generated data is synthetic, and the model intentionally avoids advanced feature engineering. The reported accuracy reflects only this demonstration dataset; it is not evidence of performance for a real business.
