@@ -1,0 +1,10 @@
+{
+  "data_start": "2024-01-01",
+  "data_end": "2024-09-30",
+  "sku_count": 12,
+  "moving_average_window_weeks": 4,
+  "backtest_weeks": 4,
+  "random_seed": 42,
+  "forecast_horizon_weeks": 1,
+  "data_type": "synthetic demonstration data"
+}
