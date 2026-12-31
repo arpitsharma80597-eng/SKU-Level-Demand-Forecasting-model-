@@ -1,0 +1,13 @@
+sku,forecast_week,forecast_units,method
+SKU001,2024-10-07,80.7500,4-week moving average
+SKU002,2024-10-07,96.0000,4-week moving average
+SKU003,2024-10-07,110.5000,4-week moving average
+SKU004,2024-10-07,124.5000,4-week moving average
+SKU005,2024-10-07,139.7500,4-week moving average
+SKU006,2024-10-07,153.7500,4-week moving average
+SKU007,2024-10-07,168.0000,4-week moving average
+SKU008,2024-10-07,182.0000,4-week moving average
+SKU009,2024-10-07,196.7500,4-week moving average
+SKU010,2024-10-07,210.5000,4-week moving average
+SKU011,2024-10-07,224.5000,4-week moving average
+SKU012,2024-10-07,238.7500,4-week moving average
